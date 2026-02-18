@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #1a1a2e;
+  --surface: #16213e;
+  --accent: #e94560;
+  --text: #eeeeee;
+  --muted: #999999;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* Eval bar gradient */
+.eval-bar-white {
+  background: linear-gradient(to top, #ffffff, #f0f0f0);
+}
+.eval-bar-black {
+  background: linear-gradient(to top, #333333, #1a1a1a);
+}
+
+/* Coach panel styling */
+.coach-message {
+  @apply rounded-lg p-3 text-sm leading-relaxed;
+}
+.coach-message.best {
+  @apply border-l-4 border-coach-best bg-coach-best/10;
+}
+.coach-message.good {
+  @apply border-l-4 border-coach-good bg-coach-good/10;
+}
+.coach-message.inaccuracy {
+  @apply border-l-4 border-coach-inaccuracy bg-coach-inaccuracy/10;
+}
+.coach-message.mistake {
+  @apply border-l-4 border-coach-mistake bg-coach-mistake/10;
+}
+.coach-message.blunder {
+  @apply border-l-4 border-coach-blunder bg-coach-blunder/10;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 3px;
+}
